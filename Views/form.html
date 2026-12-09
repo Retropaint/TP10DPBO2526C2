@@ -1,0 +1,12 @@
+<p><a href="?entity={{ENTITY}}">← Backk</a></p>
+<section class="form-card">
+    <h1>{{FORM_TITLE}}</h1>
+    {{ERRORS}}
+    <form method="post" action="?entity={{ENTITY}}&action=save&id={{ID}}">
+        {{FORM_FIELDS}}
+        <div class="form-actions">
+            <button type="submit">Save record</button>
+            <a class="button secondary" href="?entity={{ENTITY}}">Cancel</a>
+        </div>
+    </form>
+</section>
